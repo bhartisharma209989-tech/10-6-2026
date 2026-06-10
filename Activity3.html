@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>
+            Javascript Arrow Functions
+        </title>
+    </head>
+    <body>
+        <h2>Javascript Arrow Functions</h2>
+        <p>This example shows an Arrow Function with a parameter/argument.</p>
+        <p id="result_add"></p>
+        <p id="result_sub"></p>
+        <p id="result_mul"></p>
+        <p id="result_div"></p>
+        <p id="result_num4"></p>
+        <script>
+            const add = (a,b) => a + b;
+            const sub = (a,b) => a - b;
+            const mul = (a,b) => a * b;
+            const div = (a,b) => a/b;
+            const a = (a,b,c,d) => a + b + c + d;
+
+            document.getElementById("result_add").innerHTML = add(4,6);
+            document.getElementById("result_sub").innerHTML = sub(10,5);
+            document.getElementById("result_mul").innerHTML = mul(5,9);
+            document.getElementById("result_div").innerHTML = div(10,2);
+             document.getElementById("result_num4").innerHTML = a(10,2,20,30);
+        </script>
+    </body>
+</html>
